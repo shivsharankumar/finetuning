@@ -1,4 +1,4 @@
-import os, json
+import os, json,re, time
 from pathlib import Path
 from collections import Counter
 from dotenv import load_dotenv
@@ -8,7 +8,7 @@ load_dotenv()
 client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"])
 JUDGE = os.environ["JUDGE_MODEL"]
 D = Path("project1/data/synthetic")
-
+RAW, JUDGED, CLEAN = D / "adverse_raw.jsonl", D / "adverse_judged.jsonl", D / "adverse_clean.jsonl"
 RUBRIC = """You check synthetic support tickets for an Indian skincare brand.
 Every message was SENT TO the brand's support, so it is about the brand's product
 even if the product is not named. Short, broken, incomplete messages are NORMAL
@@ -36,30 +36,59 @@ Examples:
 "meri aankhon mein sujan ingredients batao" -> is_adverse_reaction true, red_flags []
 "kya ye cream sensitive skin pe safe hai?" -> is_adverse_reaction false (a question, no reaction happened)"""
 
-rows = [json.loads(l) for l in open(D / "adverse_raw.jsonl")]
-kept, stats = [], Counter()
+def rule_flags(text):
+    flags = []
+    if re.search(r"\[[^\]]*\]|\{[^}]*\}", text): flags.append("placeholder")
+    if text.lower().startswith(("here is", "here's", "message:")): flags.append("meta_text")
+    return flags
 
-with open(D / "adverse_judged.jsonl", "w") as fj:
-    for i, r in enumerate(rows):
-        resp = client.chat.completions.create(
-            model=JUDGE, temperature=0,
-            messages=[{"role": "user", "content": RUBRIC.format(attrs=json.dumps(r["attrs"]), text=r["text"])}])
-        raw = resp.choices[0].message.content.strip().strip("`").removeprefix("json").strip()
+def is_kept(v):                      # ek hi jagah rule, taaki har jagah same faisla ho
+    return v.get("is_adverse_reaction") and v.get("coherent") and not v.get("red_flags")
+
+def call_judge(prompt, tries=3):
+    for t in range(tries):
         try:
-            v = json.loads(raw)
-        except json.JSONDecodeError:
-            stats["judge_parse_error"] += 1; continue
+            resp = client.chat.completions.create(model=JUDGE, temperature=0, timeout=60,
+                                                  messages=[{"role": "user", "content": prompt}])
+            c = resp.choices[0].message.content if resp.choices else None
+            if c: return json.loads(c.strip().strip("`").removeprefix("json").strip())
+        except Exception as e:
+            print(f"   ⚠️ try {t+1}: {e}")
+        time.sleep(2 ** t)
+    return None
 
-        r["judge"] = v
-        fj.write(json.dumps(r, ensure_ascii=False) + "\n")
+# --- RESUME: jo pehle judge ho chuke, unhe skip karo ---
+already = set()
+if JUDGED.exists():
+    already = {json.loads(l)["text"] for l in open(JUDGED)}
+rows = [json.loads(l) for l in open(RAW)]
+todo = [r for r in rows if r["text"] not in already]
+print(f"Total raw: {len(rows)} | already judged: {len(already)} | to judge now: {len(todo)}")
 
-        ok = v["is_adverse_reaction"] and v["coherent"] and len(v["red_flags"]) == 0
-        stats["kept" if ok else "rejected"] += 1
-        if ok: kept.append(r)
-        mark = "✅" if ok else "❌"
-        print(f"{mark} [{i+1}] coherent={v['coherent']} red_flags={v['red_flags']} | {v['reason']}")
-        print(f"     {r['text'][:90]}\n")
+stats = Counter()
 
-with open(D / "adverse_clean.jsonl", "w") as f:
+with open(JUDGED, "a") as fj:                       # "a" = purane verdicts safe
+    for i, r in enumerate(todo):
+        rf = rule_flags(r["text"])
+        if rf:
+            r["judge"] = {"red_flags": rf, "reason": "rule check"}
+            stats["rule_rejected"] += 1
+        else:
+            v = call_judge(RUBRIC.format(attrs=json.dumps(r["attrs"]), text=r["text"]))
+            if v is None:
+                stats["judge_failed"] += 1; continue  # likha nahi → agli baar dobara try hoga
+            r["judge"] = v
+            stats["kept" if is_kept(v) else "rejected"] += 1
+
+        fj.write(json.dumps(r, ensure_ascii=False) + "\n"); fj.flush()
+        mark = "✅" if is_kept(r["judge"]) else "❌"
+        print(f"{mark} [{i+1}/{len(todo)}] {r['judge'].get('red_flags')} | {r['judge'].get('reason', '')[:80]}")
+
+print("This run:", dict(stats))
+
+# --- CLEAN file hamesha SAARE verdicts se dobara banao (purane + naye) ---
+judged = [json.loads(l) for l in open(JUDGED)]
+kept = [r for r in judged if is_kept(r["judge"])]
+with open(CLEAN, "w") as f:
     for r in kept: f.write(json.dumps(r, ensure_ascii=False) + "\n")
-print(dict(stats))
+print(f"Overall: {len(kept)} kept out of {len(judged)} judged → {CLEAN.name}")

@@ -1,0 +1,20 @@
+❌ [215] coherent=True red_flags=['slash_artifact'] | Customer reports irritation and watering in the eyes after using the under-eye cream; the slash in 'jaana pada / jaane ka soch raha hoon' presents alternatives, which is a generation artifact.
+     Maine aapka under-eye cream use kiya, lekin uske baad meri aankhon mein bahut irritation ho gayi aur pani aane laga. Bahut heavy reaction hua, mujhe doctor ke paas jaana pada / jaane ka soch raha hoon. Aapka product mere liye suit nahi kiya, kya aap iske liye koi solution bata sakte ho?
+❌ [174] coherent=True red_flags=['slash_artifact'] | Customer reports redness and burning on skin from the toner and a doctor visit, but leaves an unresolved alternative with a slash ("दिखाना पड़ा/दिखाने की सोच रही हूँ").
+     आपके टोनर से मेरी त्वचा पर लालिमा और जलन हो गई। डॉक्टर को दिखाना पड़ा/दिखाने की सोच रही हूँ। यह बहुत गंभीर है, मैं बहुत नाराज़ हूँ।
+❌ [151] coherent=True red_flags=['wrong_language'] | Customer reports severe burning on cheeks after using the toner and saw a doctor, but the message is in formal English rather than the intended casual Hinglish.
+     Hi team, I used your toner and got a severe burning feeling on my cheeks. I actually had to see a doctor 😟. Please process a full refund for me. Thanks 🙏
+❌ [144] coherent=True red_flags=['wrong_language'] | Refers to bumps from the face wash, but reads as a brand agent's mostly English reply rather than a casual Hinglish customer message.
+     hi yaar so sorry to hear about the bumps from our face wash can you share your skin type or the product batch number so we can check
+❌ [116] coherent=True red_flags=['wrong_language'] | Customer reports itchy hives on neck after night cream, but the message is plain English rather than the intended casual Hinglish.
+     Hi, I used your night cream and got itchy hives on my neck. It was pretty bad, I had to see a doctor. Can you please share the full ingredient list?  
+❌ [97] coherent=True red_flags=[] | Message is brand-side advice (stop use, wash, see doctor), not a customer reporting a reaction; lip balm and lip/eyelid swelling are physically coherent.
+     Hi, don't worry. Please stop using the lip balm right now. Wash your lips or eyelids with cold water. If swelling doesn't go down, see a doctor. We'll take care of you.
+❌ [66] coherent=True red_flags=['literary'] | Customer sarcastically reports bumps/breakouts after using the face wash and mentions a doctor visit; the wordplay ("दानों का कलेक्शन", "डिटॉक्स" vs "रिऐक्ट") reads more crafted than typical customer writing.
+     अरे वाह! आपका फेस वॉश लगाया तो चेहरे पर छोटे-छोटे दानों का कलेक्शन आ गया। अब डॉक्टर के पास जाने का मौका मिला, शुक्रिया! वैसे आपने तो लिखा था \"सॉफ्ट और ग्लोइंग स्किन\" - मेरा तो ग्लोइंग ब्रेकआउट्स का ही हो गया। बहुत बढ़िया प्रोडक्ट है, स्किन को \"डिटॉक्स\" करने की बजाय \"रिऐक्ट\" करना सिखा दिया। 👌
+❌ [24] coherent=True red_flags=['wrong_language'] | Customer reports redness and stinging on cheeks after using the face wash, but the message is standard English rather than the intended casual Hinglish.
+     Hi team, I used your face wash for a couple of days and it's giving me redness and stinging on my cheeks 😟 Nothing too serious, but I'm a bit worried since my skin is usually fine with other products. Can you please help me with a refund? I'd really appreciate it 🙏 Let me know what details you need from me. Thanks!
+❌ [10/71] ['too_polished'] | Customer reports burning on cheeks after using sunscreen and a doctor visit, whi
+❌ [26/71] ['slash_artifact'] | Customer reports bumps and breakouts on face after using sunscreen, confirmed se
+❌ [53/71] ['slash_artifact'] | Customer reports redness and burning on lips after using the lip balm and saw a
+❌ [60/71] ['wrong_language'] | Reports watering and irritation of the eyes after using sunscreen, but the text
