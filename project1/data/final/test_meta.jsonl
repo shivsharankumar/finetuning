@@ -1,0 +1,412 @@
+{"text": "want assistance to lodge a claimn against ur organization", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to shop some items?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need to check in which cases can i request an reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can uhelp me to shop some items", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I'd like to see ur money back guarantee how to do it", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "सनस्क्रीन लगाने के बाद लालिमा और जलन हो रही है 😟 इसमें क्या सामग्री है?", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "i ahve got to shop an article will uhelp me", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to see the withdrawal penalties", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to check what shipping methods are available", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "could you mail me my goddamn invoices from support page?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i want help speaking to a person", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i do not know how i can earn several of ur product", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see the ETA of order GN235300?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help to see in what cases can I request to be reimbursed", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I exxpect a rebate of support pageRs 675", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance buying a few of your item", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hey, I was thinking of trying your under-eye cream but I'm a bit skeptical. My skin is combination type  -  oily on the T-zone but dry around the eyes. Will this cream suit that or will it make my under-eye area more oily? Please tell me honestly, I don't want to waste money.", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "i need assistance to check purchase GN704788 status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need help to correct the delivery address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can I see the fucking status of order GN505426?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i want assistance to receive my money back", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need help to check the early exit charges", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need help earning a few of your product", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know how to speak to an agent", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see the early exit charge?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i cannot find the early termination chaarges", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I purchased some items, cancel order GN379766", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Maine aapka sunscreen use kiya, usse meri aankhon mein irritation aur paani aa raha hai. Thoda worried hoon, kya karo?", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "आपके टोनर से चेहरा लाल हो गया और जलन हो रही है।", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "assistance to cancel purchase GN141832", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have paid support pageRs 1959 for an item help receiving a reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to delete an item from purchase GN764532", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help seeing what shipping methods uoffer", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to see if there are any news on the compensation", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "ये फेस वॉश दिन में कितनी बार और किसके साथ लगाना है?", "label": "Product Query", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "Mere cousin ka reaction aaya, should I still try your lip balm? 😅", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": true}
+{"text": "i dont khow how to cancel order GN171849", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can I list the payment options?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Ma'am, I used your moisturizer and my cheeks are burning a bit. It feels very uneasy. Please cancel my order and give me a refund.", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "can uhelp me to make a complaint againsy ur business", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have to delete an item from order GN974190", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need ehlp seeing the termination fees", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check the payment options", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me to check what shipment options you offer?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i want help to talk to customer assistance", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "do ya ship toUSA", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "buy some articles", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "transfer to me an agent", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me to order some items ?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see bill #85632?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know how I can see the early exit penalties", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "see early exit fee", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help trying to correct the address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have put the old address by mistkae help me modifying it", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i cant find the bloody early exit fee could yahelp me", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how do I make a consumer claim against your business?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need to check ur refund policy can i get some help", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "helpme speaking with somebody", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help to order an article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "yaar aapke sunscreen ne meri aankhon mein jaln aur paani la diya 😤 abhi doctor dikhane ka soch raha hoon. batao ismein kaunsa ingredient hai jo aisa kar raha hai? 🧐", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "hi i am so excited to use your face wash i have pimples tanning dark spots and redness on my face will this product cure or reduce all these problems please tell me i really want to try it and hope it works for me", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": true}
+{"text": "where can i check themethods for shipment", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can i see the termniation penalty", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help to cancel purchase GN684004", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i do not know how i can file a claim against ur business", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help trying to correct my shipping address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help to see ur reimbursement policy", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how could I lodge a reclamation?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where do i see if there is anything new on my compensation", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what i need to do to chat with an agent", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can i check how soon can i expect my item", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need to speak with a live agent", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need help to download my blls from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help to see in what situations can i ask to be refunded", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help to check in what cases can I ask for a reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have to get the goddamn bill from support page, help me", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "what is my rebate status?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I call to see the shipping methods", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i do not know what i have to do to download invoice #12588", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need assistance to purchase several of your article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance demanding compensations", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hi team, maine aapka sunscren use kiya aur mere cheeks pe burning feel ho raha hai.\nThoda mild hai but I'm worried. Muje laga ki yeh safe hoga.\nKya yeh normal reaction hai? Pehle kabhi aisa nahi hua.\nPlease batao kya karna hai. Thanks.", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "Arre yaar, maine tera body lotion lagaya aur literally meri skin peel ho rahi hai 😤. Bahut worried ho gaya, ye mild hai ya kuch serious? Toh aisa product kyu bheja jo meri skin se match nahi karta? Pls kuch batao jaldi, warna main aur kuch nahi lagaunga.", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "i dont want order GN796503", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to edit the bloody deliveryaddress", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need help to delete some products from order GN109853", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have problems with cancelling purchase GN802258", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me obtain a compensation of my money?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where to check the termination charges?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want assistance to take a quick look at the invoice #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know how I could request my money back", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "see the status of the reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "नमस्ते, मैंने आपका सनस्क्रीन इस्तेमाल किया था, लेकिन उससे मेरी आँखों में बहुत जलन और पानी आने लगा 😟। मैंने तुरंत इस्तेमाल बंद कर दिया, पर अब भी थोड़ी जलन हो रही है। क्या आप बता सकते हैं कि ऐसा क्यों हुआ? और कृपया इसका रिफंड या कोई हल बताएँ 🙏। धन्यवाद।", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "maine aapka face wash liya tha use karne ke baad mere face par redness aur stinging hua moderate level tha to maine use karna band kar diya ab main apna ek aur order jo kiya hai use cancel karna chahti hu please help", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "I can't afford purchase GN656932, could you cancel it?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what i need to do to see the withdrawal fee", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I would like to check if there are any news on the refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need help with switching an article of order GN666432", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "uhave a free number to speak to customer service", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need help seeing in which cases can I ask for a reufnd", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help me call customer assistance", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I habe got to file a complaint", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i do not know how i can get a restitution of my money", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need assistance seeing the early termination fees", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "what time can I get in touch with customer assistance?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to talk with someone", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help removing something from purchase GN203996", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hey, maine tumhara night cream dekha but I'm confused if yeh meri oily skin ke liye theek rahega ya nhi? Batao pls, combination skin hai meri.", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "need help to check ur available payment modalities", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to check the options for shipping, help me", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help checking how soon can I expect the delivery", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check what hours I can contact customer support", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can I make a consumer claim?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know how I can cancel purchase GN542042", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can I see what shipping methods I can choose?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I expect a refund of Rs 2948 dollars, has it been processed?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have to see how soon can I expect the item, help me", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "there is a problem trying to modify the delivery address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know how I can talk with a human agent", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help me to uby several products", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "could I see when will my article arrive?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "getting invoices from June", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know what I have to do to download my bill #37777", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what to do to cancel order GN694916", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check purchase GN515712 current status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hey, maine aapka sunscreen lagaya toh meri cheeks jalne lagi 😟 Maine use karna band kar diya. Kya karna chahiye?", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "help me see what damn shipment methods are available", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need assistance takling with an assistant", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have to check my restitution current status, how to do it?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I would like to check the options for shipping", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me to get the bills from support page?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how do I see when will my product arrive?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check the available shipping options", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help downloading invoice #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help to check purchase GN900152 current status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to cancel purchase GN392136?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need assistance with canceling order GN938722", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need help checking what shipment options you offer", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "wanna see in which cases can i ask for a reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to look for the invoice #12588", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to check the early termination fees", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you tell me your damn payment methods?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i want assistance to notify of payment errors", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what i need to do to get the invoice #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help cancelling order GN120324", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to see in what cases can I request refunds", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have to see in hwat situations can I ask for a refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i call to chevk when my product is gonna arrive", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how could I get information aout an address update?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance to give a quick look at my bill #37777", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Ye lip balm pimples aur tanning thik kar dega? Mujhe doubt hai yaar. Confirm karo na.", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": true}
+{"text": "can you help me to solve an issue with payment?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "cann I lodge a consumer reclamation against your business?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "नाइट क्रीम लगाई तो काले धब्बे हो गए 😡😤", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "what do i have to do to give a quick look at my bill #00108", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want asistance to download the bill #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance to file a reclamation against your company", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I am trying to see in what situations can I ask for a refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "क्या यह सनस्क्रीन ऑयली स्किन के लिए ठीक है?", "label": "Product Query", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "I want assistance to list your accetped payment modalities", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to shop some items, how to do it?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how do i demand a compensation of money", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "नमस्ते, मैंने आपका टोनर देखा है लेकिन कन्फ्यूज़ हूँ 😕 क्या ये ऑयली स्किन के लिए सही रहेगा? या फिर कॉम्बिनेशन स्किन पर भी इस्तेमाल कर सकते हैं? 🤔", "label": "Product Query", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "Hair oil ne face pe bumps de diye, thnx", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "want assistance seeing ur money back guarantee", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I cannot find my invoices from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "मैंने आपकी बॉडी लोशन लगाया है, लेकिन समझ नहीं आ रहा कि ये पिंपल्स और टैनिंग पर असर करेगा या नहीं? डार्क स्पॉट्स और लालिमा भी है, क्या इससे ठीक हो जाएगा?", "label": "Product Query", "source": "synthetic", "lang": "hindi", "hard_negative": true}
+{"text": "modify purchase GN797416", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how could I check the early termination charges?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help me purchase some of your item", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check my reimbursement status", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I'd like to purcjase several of ur item help me", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need assistance reporting a problem with payment", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check order GN862847 status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have to list thye available payment modalities", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i try to make a bloody consumer complaint against ur company", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can I see how soon can I expect the fucking item?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Face wash se aankhon mein paani jalan, doctor dikhaya 😢 ingredients", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "i dont know how to cancel purchase GN423232", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know how i can notify of an error with online payment", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Great face wash, gave me red stingy skin. Cancel my oder pls.", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "I try to check at what time I can reach customer assistance", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "canmcel order GN662336", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to get a rebate of money?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see the methods for delivery", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance acquiring a product", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what i need to do to download my inovice #00108", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have to see the cancellation penalties, how do I do it?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want assistance to change my delivery address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to order several of your article?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can I make a consumer complaint against your business?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know how to hceck the payment options", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know how I can check the rebate status", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance cancelling purchase GN561239", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hey! Will this serum suit oily skin too? 🧴✨", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "can I see the payment options?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know what to do to talk with an operator", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance to check order GN559457 current status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance canceling order GN910620", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to see the allowed payment methods, can you help me?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me to ask for a reimbursement of my money?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "edit ordr GN646781", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "maine aapka sunscreen lagaya\nmeri eyes mein paani aur irritation aa raha hai\nmujhe thoda chinta hai kya ye theek hai", "label": "Adverse Reaction", "source": "synthetic", "lang": "broken", "hard_negative": false}
+{"text": "I want help notifying of troubles with payments", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see what shipment options are available?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I paid support pageRs 2801 for this product, help to get a compensation", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i cannot speak with a person", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I am calling to get my goddamn invoices from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "see the bills from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need t see the accepted payment options, will you help me?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "आपके मॉइश्चराइज़र से मेरी त्वचा पर लालिमा और जलन हो गई।\nबहुत गंभीर रिएक्शन है, मुझे डॉक्टर के पास जाना पड़ा।\nआपको तुरंत इसका समाधान निकालना होगा।", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "I have chosen a wrong shipping address , how do I update it?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know how I can get my goddamn invoice from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hello, hair oil lagaya to skin pe redness aur sting hua. Please mera dusra order bhi cancel kar do. Thanks.", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "I'm waiting for a refund of Rs 430 dollrs", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "seemy bill from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where do i check the cancellation penalty", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how much will you charge me for canceling the contract?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can ya help me see the early termination fee", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance to see what shipping options I have", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "change order GN717457", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how do I demand a compensation of my money?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i call to check how long it takes for the item to arrive", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have got to list the accepted payment methods how to do it", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know what I need to do to speak to someone", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need to get in touch with customer assistance how to do it", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "what do I need to do to lodge a customer complaint?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "your lip balm caused redness and stinging saw doctor refund", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "I used your moisturizer and my cheeks started burning badly. 😡 It felt like fire on my skin. I had to wash it off immediately. I am very angry and disappointed. I have stopped using it now. 😤", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "modify order370795561790", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need assistance filing a reclamation against your company", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can I get the bill from support page?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help me to see in what cases can I ask for a damn refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Bhai maine toh trust karke tumhara body lotion lagaya aur ab meri skin peel ho rahi hai jaise kisi chemical daal diya ho. Bahut jal raha hai aur redness bhi aa gayi hai. Maine use karna band kar diya ab. Aur haan, jo order maine abhi kiya hai woh cancel kar do, main risk nahi lunga ab. Pls refund process karo jald se jald.", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "Diffrence batao dono face wash main? very excited!!", "label": "Product Query", "source": "synthetic", "lang": "broken", "hard_negative": false}
+{"text": "I need to lodge a damn consumer claim, ehlp me", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can uhelp me to swap something of order GN377501", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i expect a compensation of Rs 1054 dollars", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need to talk with customer assistance, can you help me?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "bhai ye moisturizer lagaane se pimples aur tanning thoda bhi kam hoga ya bas moisture hi milega? dark spots aur redness pe kuch asar dikhta hai? mujhe doubt hai.", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": true}
+{"text": "help me chatting with a person", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can i report problems with online payment", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help to earn some articles", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "would it be possible to ask for compensations of my money?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "what do I have to do to file a customer complaint?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance to cancel order GN545798", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need help downloading my bill #00108", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to chat with a person", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "सनस्क्रिन से लाली और जलन हो गई, अब डर लग रहा है। कृपा मेरा दूसरा ऑडर कैंसल कर दिजिए।", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "i expect a rebate of support pageRs 263", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can I see the termination charges?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me toorder a few of your product?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "will you show me the termination charge?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "find the bill from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to acquire several products", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "acquire an item", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I exxpect a rebate of support pageRs 1430", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have got to check the rebate current status", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help to see my bilo from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see what options for delivery you offer?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know what to do to obtain a compensation", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help seeing what delivery options you offer", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have to check in what cases can i request a reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to lodge a customer reclamation", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I used the toner I bought from you and my face had a very bad reactionn. The skin started peeling off badly and it is very painful. I had to go to the doctor because it got so severe. I am very worried about my face now. Plese give me a full refund for this productt.", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "help me check what hours i can call customer service", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need help speaking to somebody", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Maine aapka under-eye cream lagaya, abhi lips or eyelids me swelling ho gayi hai. Bahut problem hai, doctor ko dikhane ki soch rahi hu. Pls help.", "label": "Adverse Reaction", "source": "synthetic", "lang": "broken", "hard_negative": false}
+{"text": "I can't correct the shipping address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you show me at what time I can reach customer service?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i cant see if there are any updates on the refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "toner se redness aur stinging ho gayi band kiya worried hoon", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "Mera face wash use kar raha hu lekin pimples aur tanning kam nahi ho rahe. Kya yeh product actually cure karega dark spots and redness? Confused ho gaya hu.", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": true}
+{"text": "i have to check the invoice #37777", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how do I check what hours I can ocntact customer service?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to track purchase GN414353", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "show me purchase GN337547 current status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "ido not know what i need to do to get the invoice #37777", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i bought something i wanna cancel order GN800305", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know what to do to speak with customer service", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "ya have a free of charge customer support number", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how can I check if there are any updates on the restitution?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "modify order GN138817", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance to see the payment methods", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help to purchase some items", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I am confused, will this under eye cream suit my combination skin?", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "i cannot see if there is anything new on my refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help to notify of troubles with online payment", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hi team, maine tumhara night cream liya hai but abhi tak koi reaction nahi hua. Bas yeh puchna hai ki actually results dekhne mein kitna time lagta hai? Kyuki pehle bhi bohot brands try kar chuka hu, but kuch fark nahi aaya. Thoda skeptical ho gaya hu honestly. Toh please bata do, seriously kitna wait karna padega?", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "I want assistance to ask for a rebate", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "check invoice #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know what I need to do to earn some bloody products", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can I check what delivery methods I can choose?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to check the early termination penalty?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hey, I'm confused between your two toners. Both look almost the same to me 🤔 what's the actual difference?", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "assistance seeing the early termination charges", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to see what options for delivery you offer", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I'd like information about changing order GN671015", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "edit ordr GN177449", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "wqhere can i order some of ur article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how could I check your money back guarantee?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to see purchase GN165858 status?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Serum se dark patches aa gaye doctor ko dikhaya hai.", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "I do not know how to get in touch with customer service", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance with cancelling order GN416232", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how do i check how son can i expect my item", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to speak with customer assistance", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need assistance with canceling purchase GN690341", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need assistance seeing when will my parcel arrive", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can  uhelp me canceling order GN407419", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "reporting issues with online payments", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want  assistance checking the withdrawal penalties", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need help to noptify of problems with online payments", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know what I need to do to buy an article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do notknow how to get refunds of my money", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "could you help me to notify of an issue with payments?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where to file a consumer complaint", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "could you mail me my goddamn invoices rfom support page?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need to see the cancellation fees , how to do it?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need to see the delivery methods, how to do it?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help seeing in which cases can I ask for a refund", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help cancelling purchase GN447235", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance to take a quick look at bill #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help solving issues with online payments", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "hi i am interested in your under eye cream\ni have combination skin and i want to know if it will suit me\ni have not used any product from you before so i am just curious\nplease let me know if this cream is good for combination skin", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "how can i see order GN488539 status", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to cancel purchase GN342495", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help seeing your allowed payment modalities", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to see the ETA of the purchase GN900190", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have problesm with a delivery address update", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how can I modify my address?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know how to speak to an assistant", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me make a clain against your business?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where to see what payment methods are available?", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help to earn several of your article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can uhelp me to see how long reimbursements usually take", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me purchasing some articles?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where to see the ETA of order GN639728?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where can i lodge a customer claim", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "icannot afford order GN852470 could i cancel it", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to see if there are any news on the reimbursement", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need to check the options for shipping, how do I do it?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to see what shipment options I can choose, help me", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Mam face wash use karne se pimples aur tanning dono sort ho jayenge kya? Thoda redness bhi hai cheek pe, pls batao.", "label": "Product Query", "source": "synthetic", "lang": "broken", "hard_negative": true}
+{"text": "help me to switch an item of order GN584417", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me canceling order GN534572?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what i need to do to buy some products", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have problems with cancelling order GN854639", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "need support modifying the address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "kya ye serum pimpls or taning kam karega", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": true}
+{"text": "I have got to see your money back policy, how can I do it?", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know what to do to earn some items", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i dont know what i have to do to download bill #85632", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want to talk to customer assistance, I need help", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance to chat with a person", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I would like to do a purchase, can you help me?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need help trying to change the address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "wanna know more about correcting the address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how can i shop a few of ur article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Really nice lip balm you have there  -  turned my lips into a tomato and gave me a nice, spicy sting I never asked for 😊 Now I'm sitting in the doctor's clinic wondering if this is your new way of giving 'glow' or just free dermatologist referrals. Please tell me which ingredient is supposed to burn like chillies so I can avoid it next time 👍", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "I am calling to check what shipping options are there", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I expect a restitution of support pageRs 1407", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance to see the termination charges", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help lodging an claim", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i call to file a reclamation against ur company", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need help to add a product to order GN297816", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "hello sir ji i have oily skin thoda sa please batao ye lip balm mere liye sahi rahega ya nahi", "label": "Product Query", "source": "synthetic", "lang": "broken", "hard_negative": false}
+{"text": "I am waiting for a reimburswment of support pageRs 1808", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "will ushow me the early terminarion charges", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "rebating  Rs 1839 dollars", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "My freind had a reaction to your face serum. Shoud I still try it? I am confused.", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": true}
+{"text": "I have got to see how soon can I expect my shipment, help me", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me to buy a damn article?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I nee assistance to cancel purchase GN468203", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how can i speak with an assistznt", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "how to see the allowed payment methods", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i do not know how i can download my bills from support page", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "want help switching some damn products of purchase GN929151", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help seeing the withdrawal penalties", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "bhai ye under-eye cream sahi se kaam karega? morning apply karo ya night, ya dono time? aur sunscreen ke upar ye lagana hai ya under? honestly, bahut products try kar chuka hoon, koi khaas fark nahi dikhta😒. thoda clarity de do please, waste nahi karna time aur paisa.", "label": "Product Query", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "where to receive goddamn reimbursements of mooney", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me to speak to customer assistance?", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me earning several products?", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "refundingsupport pageRs 1469", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have an issue changing my shipping address", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance speaking with someone", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have to demand a rebate", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want help to call customer assistance", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "can you help me edit purchase GN116093?", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I want assistance cancelling purchase GN749342", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I need assistance buying a product", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "are there any cancellation charges?", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have a queston about the payment", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hi, is this toner good for oily skin?", "label": "Product Query", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "need to purchase several of ur article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "problem with cancelling purchase GN350132", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "where to see the status of my rebate", "label": "Refund/Return", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I try to check the ETA of the purchase GN640418", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know what I have to do to see the termination fee", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I don't know what to do to shop some of your article", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "is it possible to see how soon can i expect my delivery", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i have got to buy several articles", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "wanna know about an address modification", "label": "Order Status", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I do not know how to chat with an assistant", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "i need assistance to check the accepted payment modalities", "label": "Payment/COD", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "Hello, maine aapka moisturizer use kiya. Kuch din baad mere face par small bumps aagaye, jaise brekouts. Mainne turant product use karna band kar diya kyunki reaction moderate hua. I am calm but plz tell me solushan. Aapka product meri skin par suit nahi kiya.", "label": "Adverse Reaction", "source": "synthetic", "lang": "casual", "hard_negative": false}
+{"text": "आपकी आखों के नीचे कि क्रीम से काले धब्बे हो गए। \nमैं बहुत गुस्सा हूँ और डॉक्टर को दिखाना पड़ा। \nसाथ ही मेरा दूसरा ऑर्डर कैंसल करो।", "label": "Adverse Reaction", "source": "synthetic", "lang": "hindi", "hard_negative": false}
+{"text": "mam i applied your face serum yesterday night and after some time my cheeks started burning a lot like fire i had to wash it off immediately but the pain didn't go away now i am thinking of going to the doctor please tell me what ingredients are there in this serum because i want to check if something is wrong with my skin or the product itself", "label": "Adverse Reaction", "source": "synthetic", "lang": "simple", "hard_negative": false}
+{"text": "help to speak to a live agent", "label": "Other", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "help me cancel purchase GN491559", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "I have got to see the fucking delivery methods, I need help", "label": "Pre-sales/Shipping", "source": "bitext", "lang": "en", "hard_negative": false}
+{"text": "assistance seeing the cancellation charge", "label": "Cancellation", "source": "bitext", "lang": "en", "hard_negative": false}
